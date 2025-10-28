@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakthi's Beauty Parlour - Book Your Appointment</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font family -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fef3f6; /* Soft pink background */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="bg-pink-800 text-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold tracking-tight">
+                <span class="text-pink-200">Sakthi's</span> Beauty Parlour
+            </h1>
+            <nav class="hidden md:flex space-x-6 text-lg font-medium">
+                <a href="#services" class="hover:text-pink-300 transition duration-300">Services</a>
+                <a href="#book" class="hover:text-pink-300 transition duration-300">Book Now</a>
+                <a href="#appointments" class="hover:text-pink-300 transition duration-300">Bookings</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-pink-50 py-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-10">
+            <div class="md:w-1/2">
+                <h2 class="text-5xl font-bold text-gray-900 mb-4">
+                    Unleash Your Inner Radiance.
+                </h2>
+                <p class="text-xl text-gray-600 mb-8">
+                    Experience luxury treatments, personalized care, and stunning results. Book your perfect pampering session today!
+                </p>
+                <a href="#book" class="inline-block bg-pink-600 text-white text-xl font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-pink-700 transition duration-300 transform hover:scale-105">
+                    Book Appointment
+                </a>
+            </div>
+            <div class="md:w-1/2 relative">
+                <!-- Placeholder Image - Use a stylish, circular design -->
+                <div class="w-full h-80 bg-pink-200 rounded-full shadow-2xl flex items-center justify-center border-8 border-pink-100">
+                    <svg class="w-32 h-32 text-pink-700 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11.049 2.298c.5-1.5 2.2-1.5 2.7 0l1.7 5.1h5.4c1.6 0 2.2 2.1 0.9 3.2l-4.4 3.2 1.7 5.1c.5 1.5-1.2 2.6-2.4 1.8l-4.4-3.2-4.4 3.2c-1.2.8-2.9-.3-2.4-1.8l1.7-5.1-4.4-3.2c-1.3-1.1-.7-3.2 0.9-3.2h5.4l1.7-5.1z"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-12">Our Signature Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="p-6 bg-pink-50 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="text-pink-600 mb-4 text-4xl">💅</div>
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-800">Manicures & Pedicures</h3>
+                    <p class="text-gray-600">Complete nail care, long-lasting polishes, and relaxing hand/foot massages.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-6 bg-pink-50 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="text-pink-600 mb-4 text-4xl">💆‍♀️</div>
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-800">Facials & Skin Treatments</h3>
+                    <p class="text-gray-600">Hydrating, anti-aging, and deep-cleansing facials tailored to your skin type.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-6 bg-pink-50 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="text-pink-600 mb-4 text-4xl">💇‍♀️</div>
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-800">Hair Styling & Cuts</h3>
+                    <p class="text-gray-600">Trendy haircuts, coloring, highlights, and specialized hair spa treatments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Booking Form Section -->
+    <section id="book" class="py-20 bg-pink-100">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center text-gray-900 mb-10">Book Your Slot</h2>
+            <div class="bg-white p-8 md:p-10 rounded-2xl shadow-2xl border-t-4 border-pink-600">
+                <form id="appointmentForm">
+                    <div class="mb-6">
+                        <label for="customerName" class="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
+                        <input type="text" id="customerName" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-pink-500 focus:border-pink-500 transition duration-150">
+                    </div>
+                    <div class="mb-6">
+                        <label for="service" class="block text-sm font-medium text-gray-700 mb-2">Select Service</label>
+                        <select id="service" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-pink-500 focus:border-pink-500 transition duration-150 appearance-none bg-white">
+                            <option value="" disabled selected>Choose a Service</option>
+                            <option value="Classic Manicure">Classic Manicure</option>
+                            <option value="Deep Cleansing Facial">Deep Cleansing Facial</option>
+                            <option value="Hair Cut & Style">Hair Cut & Style</option>
+                            <option value="Bridal Makeup">Bridal Makeup</option>
+                            <option value="Full Body Wax">Full Body Wax</option>
+                        </select>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div>
+                            <label for="date" class="block text-sm font-medium text-gray-700 mb-2">Date</label>
+                            <input type="date" id="date" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-pink-500 focus:border-pink-500 transition duration-150">
+                        </div>
+                        <div>
+                            <label for="time" class="block text-sm font-medium text-gray-700 mb-2">Time</label>
+                            <input type="time" id="time" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-pink-500 focus:border-pink-500 transition duration-150">
+                        </div>
+                    </div>
+
+                    <button type="submit" id="submitButton" class="w-full bg-pink-600 text-white text-xl font-semibold py-3 rounded-lg shadow-xl hover:bg-pink-700 transition duration-300 transform hover:scale-[1.01]">
+                        Confirm Booking
+                    </button>
+
+                    <div id="messageBox" class="mt-4 p-3 rounded-lg text-center hidden" role="alert"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real-Time Appointments Display Section -->
+    <section id="appointments" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center text-gray-900 mb-10">Upcoming Appointments</h2>
+            <div class="text-center mb-4 text-gray-500 text-sm">
+                <!-- User ID Display is MANDATORY for collaborative apps -->
+                <p>Logged in as User ID: <span id="currentUserId" class="font-mono text-pink-600 font-semibold">Loading...</span></p>
+                <p class="text-xs mt-1">This list updates in real-time for all parlor staff!</p>
+            </div>
+            <div id="appointmentsList" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Appointments will be inserted here by JavaScript -->
+                <div id="loadingIndicator" class="md:col-span-3 text-center p-8 text-xl text-pink-600">
+                    Loading appointments...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Sakthi's Beauty Parlour. All rights reserved.</p>
+            <p class="mt-2 text-sm text-gray-400">
+                Contact us: (555) 123-4567 | 123 Beauty Lane, Chennai
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- Firebase Core and Firestore Imports (Type: module is critical) -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, addDoc, onSnapshot, collection, query, serverTimestamp, setLogLevel } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Enable debug logging for Firebase
+        setLogLevel('Debug');
+
+        // --- GLOBAL SETUP & FIREBASE INITIALIZATION ---
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const firebaseConfig = JSON.parse(typeof __firebase_config !== 'undefined' ? __firebase_config : '{}');
+        const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+
+        let db;
+        let auth;
+        let userId = null;
+
+        const appointmentsCollectionPath = `artifacts/${appId}/public/data/appointments`;
+        const form = document.getElementById('appointmentForm');
+        const messageBox = document.getElementById('messageBox');
+        const appointmentsList = document.getElementById('appointmentsList');
+        const loadingIndicator = document.getElementById('loadingIndicator');
+
+        // Function to safely display messages
+        function showMessage(text, isError = false) {
+            messageBox.textContent = text;
+            messageBox.className = 'mt-4 p-3 rounded-lg text-center';
+            if (isError) {
+                messageBox.classList.add('bg-red-100', 'text-red-700');
+            } else {
+                messageBox.classList.add('bg-green-100', 'text-green-700');
+            }
+            messageBox.classList.remove('hidden');
+        }
+
+        // 1. Initialize Firebase and Handle Authentication
+        async function initFirebase() {
+            try {
+                const app = initializeApp(firebaseConfig);
+                db = getFirestore(app);
+                auth = getAuth(app);
+
+                // Authenticate user
+                if (initialAuthToken) {
+                    await signInWithCustomToken(auth, initialAuthToken);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+                onAuthStateChanged(auth, (user) => {
+                    if (user) {
+                        userId = user.uid;
+                        document.getElementById('currentUserId').textContent = userId;
+                        // Start listening for appointments once authenticated
+                        listenForAppointments();
+                    } else {
+                        document.getElementById('currentUserId').textContent = 'Not Authenticated';
+                    }
+                });
+
+            } catch (error) {
+                console.error("Error initializing Firebase:", error);
+                showMessage("Failed to connect to the database. Please try again.", true);
+            }
+        }
+
+        // 2. Handle Appointment Submission
+        async function handleFormSubmit(event) {
+            event.preventDefault();
+
+            if (!db || !userId) {
+                showMessage("Database connection not ready. Please wait.", true);
+                return;
+            }
+
+            const customerName = document.getElementById('customerName').value.trim();
+            const service = document.getElementById('service').value;
+            const date = document.getElementById('date').value;
+            const time = document.getElementById('time').value;
+
+            if (!customerName || !service || !date || !time) {
+                showMessage("Please fill out all fields.", true);
+                return;
+            }
+
+            document.getElementById('submitButton').textContent = 'Booking...';
+            document.getElementById('submitButton').disabled = true;
+
+            try {
+                const newAppointment = {
+                    customerName: customerName,
+                    service: service,
+                    date: date,
+                    time: time,
+                    bookedAt: serverTimestamp(),
+                    bookedBy: userId,
+                };
+
+                await addDoc(collection(db, appointmentsCollectionPath), newAppointment);
+
+                showMessage(`Success! Appointment booked for ${customerName} for a ${service} on ${date} at ${time}.`, false);
+                form.reset(); // Clear the form
+            } catch (error) {
+                console.error("Error adding document: ", error);
+                showMessage("Booking failed: " + error.message, true);
+            } finally {
+                document.getElementById('submitButton').textContent = 'Confirm Booking';
+                document.getElementById('submitButton').disabled = false;
+            }
+        }
+
+        // 3. Real-time Listener for Appointments
+        function listenForAppointments() {
+            if (!db) return;
+
+            const q = query(collection(db, appointmentsCollectionPath));
+
+            onSnapshot(q, (snapshot) => {
+                const appointments = [];
+                snapshot.forEach((doc) => {
+                    const data = doc.data();
+                    appointments.push({
+                        id: doc.id,
+                        ...data
+                    });
+                });
+
+                // Sort appointments by date and time (newest first)
+                appointments.sort((a, b) => {
+                    const dateTimeA = new Date(`${a.date}T${a.time}`);
+                    const dateTimeB = new Date(`${b.date}T${b.time}`);
+                    return dateTimeA - dateTimeB; // Ascending order
+                });
+
+                renderAppointments(appointments);
+
+                if (loadingIndicator) {
+                    loadingIndicator.classList.add('hidden');
+                }
+            }, (error) => {
+                console.error("Error fetching real-time appointments: ", error);
+                showMessage("Error loading appointments.", true);
+                if (loadingIndicator) {
+                    loadingIndicator.textContent = 'Failed to load appointments.';
+                }
+            });
+        }
+
+        // 4. Render Appointments to the UI
+        function renderAppointments(appointments) {
+            appointmentsList.innerHTML = ''; // Clear previous list
+
+            if (appointments.length === 0) {
+                appointmentsList.innerHTML = `
+                    <div class="md:col-span-3 text-center p-8 text-xl text-gray-500 bg-gray-50 rounded-xl">
+                        No appointments booked yet. Be the first!
+                    </div>
+                `;
+                return;
+            }
+
+            appointments.forEach(appointment => {
+                const appointmentCard = document.createElement('div');
+                appointmentCard.className = 'bg-white p-6 rounded-xl shadow-lg border-l-4 border-pink-500 flex flex-col justify-between';
+                
+                const bookingTime = appointment.bookedAt ? appointment.bookedAt.toDate().toLocaleDateString('en-US', { hour: '2-digit', minute: '2-digit' }) : 'N/A';
+
+                appointmentCard.innerHTML = `
+                    <div>
+                        <p class="text-xs font-medium text-pink-600 mb-1">${appointment.date} at ${appointment.time}</p>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">${appointment.customerName}</h3>
+                        <p class="text-lg text-gray-700 font-semibold mb-3">${appointment.service}</p>
+                    </div>
+                    <div class="border-t pt-2 mt-2 text-sm text-gray-500">
+                        <p>Booked by User: <span class="font-mono text-xs">${appointment.bookedBy.substring(0, 8)}...</span></p>
+                    </div>
+                `;
+                appointmentsList.appendChild(appointmentCard);
+            });
+        }
+
+        // --- EVENT LISTENERS & INITIAL CALLS ---
+        window.onload = initFirebase;
+        form.addEventListener('submit', handleFormSubmit);
+
+    </script>
+
+</body>
+</html>
